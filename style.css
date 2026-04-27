@@ -1,0 +1,146 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body {
+   font-family: 'Segoe UI', Arial, sans-serif;
+   background-color: #F0F4F8;
+   color: #333333;
+}
+
+header {
+   background-color: #1B2A4A;
+   color: #FFFFFF;
+   padding: 20px 30px 0px 30px;
+   text-align: center;
+}
+
+header h1 {
+   font-size: 2rem;
+   letter-spacing: 2px;
+   color: #FFFFFF;
+   margin-bottom: 6px;
+}
+
+header p {
+   color: #CBD5E1;
+   font-size: 0.95rem;
+   margin-bottom: 16px;
+}
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px ;
+    box-shadow: 0 5px 15px rgb(251, 251, 252);
+    gap: 30px;
+
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    color: #faf5f5;
+    text-decoration: none;
+    font-size: 1em;
+    font-weight: 500;
+    padding: 10px 60px;
+    margin: 10px 10px;
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.15);
+    border: 2px solid #ffffff;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #f4f4f4;
+    color: #0b021b;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(25, 118, 210, 0.3);
+}
+
+main {
+   max-width: 760px;
+   margin: 40px auto;
+   background-color: #FFFFFF;
+   border-radius: 10px;
+   padding: 36px 40px;
+   box-shadow: 0 2px 16px rgba(27, 42, 74, 0.10);
+   border-top: 4px solid #162036;
+   line-height: 1.5;
+   
+}
+
+main h2 {
+   color: #1B2A4A;
+   font-size: 1.6rem;
+   font-weight: 700;
+   margin-bottom: 14px;
+   text-align: center;
+}
+
+main h4,
+main p {
+   color: #444444;
+   font-size: 0.97rem;
+   line-height: 1.7;
+   margin-bottom: 10px;
+}
+
+main ul {
+   padding-left: 22px;
+   margin: 10px 0 16px 0;
+}
+
+main ul li {
+   margin-bottom: 8px;
+   color: #444444;
+   font-size: 0.95rem;
+   line-height: 1.6;
+    max-width: 800px;
+    margin: 50px auto;
+
+}
+
+main ul li p {
+   display: inline;
+}
+h3, .accent-heading {
+   color: #2196A6;
+   font-size: 1.2rem;
+   font-weight: 600;
+   margin: 20px 0 10px 0;
+}
+
+hr {
+   border: none;
+   border-top: 1.5px solid #CBD5E1;
+   margin: 10px 0;
+}
+
+
+footer {
+  background-color: #1a2744;
+  border-top: 3px solid #060605;
+  color: rgba(239, 241, 246, 0.75);
+  text-align: center;
+  padding: 90px 90px ;
+  padding-bottom: 90px;
+  margin-top: 40px;
+  width:100%;
+}
+
+footer p {
+  margin: 5px 0;
+  font-size: 0.8em;
+}
+
+footer b {
+  color: #fbfaf9;
+}

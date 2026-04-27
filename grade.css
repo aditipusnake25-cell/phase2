@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    background: #bee7ee;
+    font-family: Arial, sans-serif;
+
+}
+
+header {
+   background-color: #1B2A4A;
+   color: #FFFFFF;
+   padding: 20px 30px 0px 30px;
+   text-align: center;
+}
+
+header h1 {
+   font-size: 2rem;
+   letter-spacing: 2px;
+   color: #FFFFFF;
+   margin-bottom: 6px;
+}
+
+header p {
+   color: #CBD5E1;
+   font-size: 0.95rem;
+   margin-bottom: 16px;
+}
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px 0;
+    box-shadow: 0 5px 15px rgb(251, 251, 252);
+    gap: 20px;
+
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    color: #fefdff;
+    text-decoration: none;
+    font-size: 1em;
+    font-weight: 500;
+    padding: 10px 60px;
+    margin: 10px 20px;
+    border-radius: 25px;
+    background-color: rgba(251, 249, 251, 0.15);
+    border: 2px solid #ffffff;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #f4f4f4;
+    color: #06040a;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(25, 118, 210, 0.3);
+}
+h1 {
+    color: white;
+    text-align: center;
+}
+
+.container {
+    background: #0a022b;
+    max-width: 700px;
+    margin: 7px;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+table {
+    width: 100%;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgb(1, 1, 15);
+
+}
+
+th {
+    background: #0d4764;
+    color: white;
+    padding: 15px;
+}
+
+th:hover {
+    background-color: #92bbca;
+    color: #040607;
+
+}
+
+td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #170558;
+    color: #eee6f3;
+    background-color: #386481;
+
+}
+
+td:hover {
+    background: #f7f4fa;
+    background-color: #e1edf1;
+    color: #18111d;
+    box-shadow: 0px 10px 15px solid black;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #1c151d;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+
+p {
+    line-height: 1.9;
+    margin-bottom: 1em;
+    color: #222425;
+    font-size: 20px;
+    
+}
+
+label {
+    color: #272e30;
+    font-size: 20px;
+}
+
+caption {
+    color: #020416;
+    margin-bottom: 1em;
+    line-height: 1.6;
+    border-color: #19051f;
+    font-size:30px;
+}
+
+footer {
+   background-color: #1a2744;
+  padding:50px;
+  margin-top: 75px;
+  text-align: center;
+  
+ 
+
+}
+
+
+footer p {
+  margin: 5px 0;
+  font-size: 1.5rem;
+}
+
+footer b {
+  color: #fbfaf9;
+}
